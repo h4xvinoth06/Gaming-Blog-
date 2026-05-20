@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Arena - Gaming Blog</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #000;
+            background: #fff;
+            line-height: 1.6;
+        }
+        header {
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        header p {
+            margin: 12px auto 0;
+            max-width: 720px;
+            color: #333;
+            font-size: 1rem;
+        }
+        .hero {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            gap: 20px;
+        }
+        .hero-card,
+        .post-card,
+        .feature-card {
+            background: #f5f5f5;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 16px;
+        }
+        .tag {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 12px;
+            background: #e0e0e0;
+            color: #000;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+        .hero-card h2 {
+            margin: 0 0 10px;
+            font-size: 1.5rem;
+        }
+        .hero-card p,
+        .post-card p,
+        .feature-card p {
+            margin: 0 0 12px;
+            color: #333;
+            font-size: 0.95rem;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid #000;
+            color: #000;
+            text-decoration: none;
+            background: #fff;
+        }
+        .grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .post-card h3,
+        .feature-card h3 {
+            margin: 0 0 10px;
+            font-size: 1.2rem;
+        }
+        .post-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            color: #555;
+            font-size: 0.9rem;
+        }
+        .section-title {
+            margin: 40px 0 16px;
+        }
+        .section-title h2 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        footer {
+            padding: 20px;
+            text-align: center;
+            color: #555;
+        }
+        @media (max-width: 680px) {
+            .hero {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="hero">
+            <span class="tag">Free Fire Blog</span>
+            <h1>Free Fire Arena</h1>
+            <p>Stay ahead of the drop zone with pro tips, weapon guides, ranked strategies, and community highlights for Free Fire players who want to win every round.</p>
+            <a class="button" href="#latest-posts">Explore Stories</a>
+        </div>
+    </header>
+
+    <main class="hero" id="latest-posts">
+        <section class="hero-card">
+            <span class="tag">Featured</span>
+            <h2>Top Free Fire landing spots for fast loot and early wins</h2>
+            <p>Discover the best map zones for aggressive rotations, high-tier loot, and quick trio or squad drops. Learn which locations give you the edge in ranked matches.</p>
+            <div class="post-meta">
+                <span>By GamerX</span>
+                <span>May 2026</span>
+                <span>Guide</span>
+            </div>
+        </section>
+
+        <section class="hero-card">
+            <h2>Latest Free Fire updates & balance changes</h2>
+            <p>Keep track of the newest meta shifts, character buffs, and weapon balancing from the latest Free Fire patch notes.</p>
+            <div class="post-meta">
+                <span>Update Log</span>
+                <span>May 2026</span>
+                <span>News</span>
+            </div>
+        </section>
+    </main>
+
+    <section class="hero">
+        <div class="section-title">
+            <h2>Recent Articles</h2>
+            <p>Fresh content for every Free Fire fan.</p>
+        </div>
+
+        <div class="grid">
+            <article class="post-card">
+                <h3>Best character combos for squad synergy</h3>
+                <p>Build the strongest squad with character abilities that boost healing, defense, and damage output in every match.</p>
+                <div class="post-meta"><span>Strategy</span><span>6 min read</span></div>
+            </article>
+
+            <article class="post-card">
+                <h3>How to dominate with the MP40 and M82B</h3>
+                <p>Weapon attachments, recoil control, and positioning tips for players who want to master close-range and mid-range combat.</p>
+                <div class="post-meta"><span>Weapons</span><span>5 min read</span></div>
+            </article>
+
+            <article class="post-card">
+                <h3>Ranked climb: zone control and final circle tactics</h3>
+                <p>Learn how to rotate safely, lock down high ground, and win the final circle without taking unnecessary risks.</p>
+                <div class="post-meta"><span>Ranked</span><span>7 min read</span></div>
+            </article>
+        </div>
+    </section>
+
+    <section class="hero">
+        <div class="section-title">
+            <h2>Why Follow Free Fire Arena?</h2>
+        </div>
+
+        <div class="cards">
+            <article class="feature-card">
+                <h3>Exclusive tips</h3>
+                <p>Weekly breakdowns of the strongest squad comps, ideal drop zones, and clutch plays to help you level up every day.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Community highlights</h3>
+                <p>Featured streamers, player shoutouts, and hot tournament moments from the global Free Fire community.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Pro-level analysis</h3>
+                <p>Deep dives into patch updates and meta changes so you can adapt faster than your opponents.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <p>Free Fire Arena | Your home for battle royale strategy, news, and guides.</p>
+    </footer>
+</body>
+</html>
